@@ -9,3 +9,9 @@ Welcome to the tolk wiki!
 * CHAT (`CTR+ALT+I`) -  more general-purpose chat interface  vs EDITS (`CTR+SHIFT+I`) -  code review flow where you can easily review generated edits and decide to accept or discard them. [Copilot Edits](https://code.visualstudio.com/docs/copilot/copilot-edits) brings the conversational flow of Copilot Chat and fast feedback from Inline
 * Add **participants** in CHAT `@workspace`, `@terminal`, which provide Copilot with access to tools.
 * Configure your testing framework setup
+
+
+## Testing
+
+* if you specify a method **signature and body**, GitHub Copilot Chat can suggest test cases that cover input parameters and expected output values.
+* in **CHAT** view can use `@workspace /test` to generate unit tests or **inline chat** `Create unit tests for the IsPrime method using the xUnit framework.`
