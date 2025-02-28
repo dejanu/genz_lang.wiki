@@ -13,5 +13,6 @@ Welcome to the tolk wiki!
 
 ## Testing
 
+* check unit testing with [pilot](https://learn.microsoft.com/en-us/training/modules/develop-unit-tests-using-github-copilot-tools/7-knowledge-check)
 * if you specify a method **signature and body**, GitHub Copilot Chat can suggest test cases that cover input parameters and expected output values.
-* in **CHAT** view can use `@workspace /test` to generate unit tests or **inline chat** `Create unit tests for the IsPrime method using the xUnit framework.`
+* in **CHAT** view, you can use `@workspace /test` to generate unit tests or **inline chat** `Create unit tests for the IsPrime method using the xUnit framework.`
