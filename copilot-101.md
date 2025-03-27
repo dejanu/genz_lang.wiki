@@ -6,7 +6,7 @@ Welcome to the tolk wiki!
 * For conversational stuff use the **SIDE PANEL CHAT** chat view
 * Some suggestions are **GHOST TEXT**, right after you hit enter, a greyed out suggestion appears
 * Don't recreate existing prompts, use **SLASH** `/` commands for `/doc`,`/explain`, `/fix`
-* CHAT (`CTR+ALT+I`) -  more general-purpose chat interface  vs EDITS (`CTR+SHIFT+I`) -  code review flow where you can easily review generated edits and decide to accept or discard them. [Copilot Edits](https://code.visualstudio.com/docs/copilot/copilot-edits) brings the conversational flow of Copilot Chat and fast feedback from Inline
+* [CHAT](https://code.visualstudio.com/docs/copilot/getting-started-chat) - more general-purpose chat interface vs EDITS  -  code review flow where you can easily review generated edits and decide to accept or discard them. [Copilot Edits](https://code.visualstudio.com/docs/copilot/copilot-edits) brings the conversational flow of Copilot Chat and fast feedback from Inline
 * Add **participants** in CHAT `@workspace`, `@terminal`, which provide Copilot with access to tools.
 * Configure your testing framework setup
 
